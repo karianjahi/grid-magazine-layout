@@ -5,5 +5,24 @@
 }
 
 html {
-    font-size: 62.5%;
+    font-size: 62.5%; /* default is 16px and this translates it to 10px*/
+}
+
+body {
+    font-family: Baskervville, serif;
+    color: linen;
+    background-color: rgb(20, 30, 40);
+}
+
+h1 {
+    font-family: Anton, sans-serif;
+}
+
+h2, h3, h4, h5, h6 {
+    font-family: Raleway, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: linen;
 }
